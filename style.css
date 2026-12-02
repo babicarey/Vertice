@@ -1508,3 +1508,106 @@ nav li {
         font-size: 11px;
     }
 }
+
+
+.rodape {
+    display: block !important;
+    position: relative;
+    width: 100%;
+    min-height: 250px;
+    background-color: #ede8df;
+    padding: 65px 8%;
+    color: #000;
+    z-index: 10;
+    clear: both;
+}
+
+.rodape-container {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.3fr;
+    gap: 50px;
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+.rodape-coluna {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.rodape-marca {
+    gap: 0;
+}
+
+.rodape-marca img {
+    display: block;
+    width: 180px;
+    height: auto;
+    margin-left: -50px;
+}
+
+.rodape-marca p {
+    margin: 0;
+    line-height: 1.4;
+    font-size: 15px;
+    text-align: left;
+}
+
+.rodape-coluna h3 {
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #080866;
+}
+
+.rodape-coluna a {
+    font-size: 14px;
+    color: #000;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.rodape-coluna a:hover {
+    color: #188cff;
+}
+
+@media (max-width: 768px) {
+    .rodape {
+        padding: 55px 6%;
+    }
+
+    .rodape-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 40px 25px;
+    }
+
+    .rodape-marca img {
+        width: 140px;
+    }
+}
+
+@media (max-width: 480px) {
+    .rodape-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 35px 18px;
+    }
+
+    .rodape-marca img {
+        width: 120px;
+    }
+
+    .rodape-coluna h3 {
+        font-size: 15px;
+    }
+
+    .rodape-coluna a {
+        font-size: 12px;
+    }
+
+    .rodape-marca p {
+        font-size: 11px;
+    }
+}
