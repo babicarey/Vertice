@@ -42,10 +42,12 @@ a {
     width: 100%;
 }
 
-.img img:not(.logo) {
-    width: 100%;
+.banner-imagem {
     display: block;
+    width: 100%;
+    height: auto;
 }
+
 
 .menu {
     position: absolute;
@@ -985,20 +987,19 @@ nav li {
 }
 
 .portfolio-imagem {
-    width: 700px;
+    width: 100%;
+    max-width: 100%;
     height: 420px;
     overflow: hidden;
     border-radius: 18px;
-
 }
 
 .portfolio-imagem img {
-    width: 700px;
-    height: 420px;
+    display: block;
+    width: 100%;
+    height: 100%;
     object-fit: cover;
-   
 }
-
 @media (max-width: 768px) {
     .portfolio {
         padding: 65px 6%;
@@ -1145,4 +1146,259 @@ nav li {
     .contato-texto h2 {
         font-size: 34px;
     }
+}
+
+
+@media (max-width: 480px) {
+
+    .servicos,
+    .percepcoes,
+    .portfolio,
+    .contato {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .sobre-texto {
+        padding: 50px 6%;
+    }
+
+    .portfolio-imagem {
+        aspect-ratio: 4 / 3;
+    }
+
+    .card-inner {
+        height: 280px;
+    }
+}
+@media (max-width: 768px) {
+
+    .sobre {
+        grid-template-columns: 1fr;
+    }
+
+    .sobre-texto {
+        padding: 55px 6%;
+    }
+
+    .sobre-texto .subtitulo {
+        font-size: 16px;
+    }
+
+    .sobre-texto h2 {
+        font-size: 36px;
+    }
+
+    .sobre-texto p {
+        font-size: 16px;
+    }
+
+    .sobre-texto a {
+        font-size: 16px;
+    }
+
+    .sobre-imagem {
+        min-height: 280px;
+    }
+
+    .servicos {
+        padding: 60px 6%;
+    }
+
+    .section-titulo .subtitulo {
+        font-size: 16px;
+    }
+
+    .section-titulo h2 {
+        font-size: 36px;
+    }
+
+    .servicos-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .servico-card,
+    .servico-card:nth-child(n) {
+        grid-column: 1;
+        width: 100%;
+    }
+
+    .card-inner {
+        height: 280px;
+    }
+
+    .processo {
+        min-height: auto;
+    }
+
+    .processo-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 60px 6%;
+    }
+
+    .processo-esquerda h2 {
+        font-size: 36px;
+    }
+
+    .processo-esquerda p {
+        font-size: 16px;
+    }
+
+    .processo-direita {
+        max-width: 100%;
+    }
+
+    .processo-etapa h3 {
+        font-size: 19px;
+    }
+
+    .processo-etapa p {
+        font-size: 15px;
+    }
+
+    .conexoes {
+        min-height: auto;
+    }
+
+    .conexoes-container {
+        min-height: auto;
+        padding: 60px 6%;
+    }
+
+    .conexoes-cabecalho h2 {
+        font-size: 27px;
+        text-align: center;
+    }
+
+    .conexoes-topicos {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 35px;
+        margin-top: 60px;
+    }
+
+    .conexao-item img {
+        margin-bottom: 20px;
+    }
+
+    .percepcoes {
+        padding: 60px 6%;
+    }
+
+    .percepcoes-cabecalho h2 {
+        font-size: 30px;
+    }
+
+    .percepcoes-cards {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .percepcao-card {
+        width: 100%;
+    }
+
+    .percepcao-card img {
+        height: auto;
+        aspect-ratio: 16 / 9;
+    }
+
+    .portfolio {
+        padding: 60px 6%;
+    }
+
+    .portfolio-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .portfolio-texto h2 {
+        font-size: 34px;
+    }
+
+    .portfolio-imagem {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 4 / 3;
+    }
+
+    .portfolio-imagem img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .contato {
+        padding: 60px 6%;
+    }
+
+    .contato-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .contato-texto h2 {
+        font-size: 34px;
+    }
+
+    .contato-formulario {
+        width: 100%;
+    }
+
+    .contato-formulario input,
+    .contato-formulario textarea {
+        width: 100%;
+    }
+
+    .logo {
+        width: 100px;
+        top: 0;
+        left: 5px;
+    }
+
+    .menu {
+        top: 25px;
+        left: auto;
+        right: 10px;
+        transform: none;
+    }
+
+    .menu ul {
+        gap: 10px;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+    }
+
+    .menu a {
+        font-size: 10px;
+    }
+
+    nav ul {
+        margin-right: 0;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .sobre-texto h2,
+    .processo-esquerda h2 {
+        font-size: 30px;
+    }
+
+    .section-titulo h2,
+    .portfolio-texto h2,
+    .contato-texto h2 {
+        font-size: 29px;
+    }
+
+    .conexoes-cabecalho h2 {
+        font-size: 24px;
+    }
+
+    .card-inner {
+        height: 260px;
+    }
+
 }
