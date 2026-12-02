@@ -1,5 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap');
 
+
 * {
     margin: 0;
     padding: 0;
@@ -11,7 +12,7 @@ html {
 }
 
 body {
-    font-family: 'Montserrat', sans-serif;
+    font-family: 'Kohinoor Bangla', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     color: #101044;
     background: #ffffff;
 }
@@ -476,7 +477,7 @@ nav li {
     margin: 0;
 }
 
-/* RESPONSIVIDADE */
+
 
 @media (max-width: 768px) {
 
@@ -579,7 +580,7 @@ nav li {
     margin: 0;
 }
 
-/* ETAPAS DA DIREITA */
+
 
 .processo-direita {
     width: 100%;
@@ -619,7 +620,7 @@ nav li {
     margin: 0;
 }
 
-/* CELULAR */
+
 
 @media (max-width: 768px) {
     .processo {
@@ -748,7 +749,7 @@ nav li {
     height: 38px;
     object-fit: contain;
      filter: brightness(0) invert(1);
-     margin-bottom: 52px;
+     margin-bottom: 220px;
 }
 
 .conexao-item h3,
@@ -1401,4 +1402,109 @@ nav li {
         height: 260px;
     }
 
+}
+
+
+
+.rodape {
+    width: 100%;
+    background-color: #ede8df;
+    padding: 65px 8%;
+    color: #000;
+}
+
+.rodape-container {
+    max-width: 1250px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.3fr;
+    gap: 50px;
+    align-items: start;
+}
+
+.rodape-coluna {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.rodape-marca {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+}
+
+.rodape-marca img {
+    display: block;
+    width: 180px;
+    height: auto;
+  margin-left: -50px;
+    
+}
+
+.rodape-marca p {
+    margin: 0;
+    padding: 0;
+    line-height: 1.4;
+    font-size: 15px;
+    text-align: left;
+}
+.rodape-coluna h3 {
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #080866;
+  
+}
+
+.rodape-coluna a {
+    font-size: 14px;
+    color: #000;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    overflow-wrap: anywhere;
+}
+
+.rodape-coluna a:hover {
+    color: #188cff;
+}
+
+@media (max-width: 768px) {
+    .rodape {
+        padding: 55px 6%;
+    }
+
+    .rodape-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 40px 25px;
+    }
+
+    .rodape-marca img {
+        width: 140px;
+    }
+}
+
+@media (max-width: 480px) {
+    .rodape-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px 18px;
+    }
+
+    .rodape-marca img {
+        width: 120px;
+    }
+
+    .rodape-coluna h3 {
+        font-size: 15px;
+    }
+
+    .rodape-coluna a {
+        font-size: 12px;
+    }
+
+    .rodape-marca p {
+        font-size: 11px;
+    }
 }
