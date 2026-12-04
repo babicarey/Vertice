@@ -115,7 +115,7 @@ nav li {
     z-index: 2;
 }
 
-/* SEÇÃO SOBRE */
+
 
 .sobre {
     display: grid;
@@ -317,7 +317,7 @@ nav li {
     transform: rotateY(180deg);
 }
 
-/* Parte superior do card */
+
 .card-topo {
     position: absolute;
     top: 20px;
@@ -341,19 +341,6 @@ nav li {
     height: 28px;
     object-fit: contain;
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -398,7 +385,7 @@ nav li {
     box-sizing: border-box;
 }
 
-/* LADO ESQUERDO */
+
 
 .processo-esquerda {
     width: 100%;
@@ -434,7 +421,7 @@ nav li {
     margin: 0;
 }
 
-/* LADO DIREITO */
+
 
 .processo-direita {
     width: 100%;
@@ -446,7 +433,7 @@ nav li {
     gap: 30px;
 }
 
-/* ETAPAS */
+
 
 .processo-etapa {
     display: flex;
@@ -749,7 +736,7 @@ nav li {
     height: 38px;
     object-fit: contain;
      filter: brightness(0) invert(1);
-     margin-bottom: 220px;
+     margin-bottom: 10px;
 }
 
 .conexao-item h3,
@@ -764,7 +751,7 @@ nav li {
     width: 100%;
     max-width: 1100px;
     margin: 0 auto;
-    margin-top: 280px;
+    margin-top: 100px;
     position: relative;
 }
 
@@ -1510,104 +1497,687 @@ nav li {
 }
 
 
-.rodape {
-    display: block !important;
-    position: relative;
-    width: 100%;
-    min-height: 250px;
-    background-color: #ede8df;
-    padding: 65px 8%;
-    color: #000;
-    z-index: 10;
-    clear: both;
-}
 
-.rodape-container {
-    display: grid;
-    grid-template-columns: 1.5fr 1fr 1fr 1.3fr;
-    gap: 50px;
-    width: 100%;
-    max-width: 1250px;
-    margin: 0 auto;
-}
 
-.rodape-coluna {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 15px;
-}
 
-.rodape-marca {
-    gap: 0;
-}
 
-.rodape-marca img {
-    display: block;
-    width: 180px;
-    height: auto;
-    margin-left: -50px;
-}
 
-.rodape-marca p {
+/* ==========================================================
+   GUIA DE CSS - CONSULTA E APRENDIZADO
+   Todos os códigos estão comentados e não serão executados.
+   ========================================================== */
+
+
+/* ==========================================================
+   1. ESTRUTURA E CONFIGURAÇÃO GERAL
+   ========================================================== */
+
+/* * seleciona todos os elementos da página */
+
+/* margin define o espaçamento externo */
+/* margin: 20px; */
+
+/* padding define o espaçamento interno */
+/* padding: 20px; */
+
+/* box-sizing controla como as dimensões são calculadas */
+/* box-sizing: border-box; */
+
+/* width define a largura */
+/* width: 100%; */
+
+/* height define a altura */
+/* height: 300px; */
+
+/* min-width define a largura mínima */
+/* min-width: 200px; */
+
+/* max-width define a largura máxima */
+/* max-width: 1200px; */
+
+/* min-height define a altura mínima */
+/* min-height: 100vh; */
+
+/* max-height define a altura máxima */
+/* max-height: 500px; */
+
+/* overflow controla o conteúdo que ultrapassa os limites */
+/* overflow: hidden; */
+
+/* overflow-x controla o excesso horizontal */
+/* overflow-x: hidden; */
+
+/* overflow-y controla o excesso vertical */
+/* overflow-y: auto; */
+
+/* Exemplo de configuração geral */
+/*
+* {
     margin: 0;
-    line-height: 1.4;
-    font-size: 15px;
-    text-align: left;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-.rodape-coluna h3 {
-    font-size: 17px;
-    font-weight: 600;
-    margin-bottom: 10px;
+body {
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+*/
+
+
+/* ==========================================================
+   2. DISPLAY E ORGANIZAÇÃO DOS ELEMENTOS
+   ========================================================== */
+
+/* display define como o elemento será exibido */
+/* display: flex; ativa o Flexbox */
+/* display: grid; ativa o Grid */
+/* display: block; ocupa uma linha inteira */
+/* display: inline; ocupa apenas o espaço do conteúdo */
+/* display: inline-block; permite largura e altura */
+/* display: none; esconde completamente o elemento */
+
+/* flex-direction define a direção dos elementos */
+/* flex-direction: row; organiza em linha */
+/* flex-direction: column; organiza em coluna */
+/* flex-direction: row-reverse; inverte a linha */
+/* flex-direction: column-reverse; inverte a coluna */
+
+/* justify-content alinha os elementos no eixo principal */
+/* justify-content: center; centraliza */
+/* justify-content: space-between; distribui com espaço entre eles */
+/* justify-content: space-around; distribui espaço ao redor */
+/* justify-content: space-evenly; distribui espaços iguais */
+/* justify-content: flex-start; alinha no início */
+/* justify-content: flex-end; alinha no final */
+
+/* align-items alinha os elementos no eixo transversal */
+/* align-items: center; centraliza */
+/* align-items: flex-start; alinha no início */
+/* align-items: flex-end; alinha no final */
+/* align-items: stretch; estica os elementos */
+
+/* gap define o espaço entre os elementos */
+/* gap: 20px; */
+
+/* row-gap define o espaço entre linhas */
+/* row-gap: 20px; */
+
+/* column-gap define o espaço entre colunas */
+/* column-gap: 20px; */
+
+/* flex-wrap permite que os elementos quebrem para outra linha */
+/* flex-wrap: wrap; */
+
+/* flex-grow permite que um elemento cresça */
+/* flex-grow: 1; */
+
+/* flex-shrink permite que um elemento diminua */
+/* flex-shrink: 1; */
+
+/* flex-basis define o tamanho inicial do elemento */
+/* flex-basis: 200px; */
+
+/* Exemplo de Flexbox */
+/*
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+*/
+
+
+/* ==========================================================
+   3. GRID E ORGANIZAÇÃO EM COLUNAS
+   ========================================================== */
+
+/* grid-template-columns define a quantidade e tamanho das colunas */
+/* grid-template-columns: 1fr 1fr; */
+
+/* repeat cria colunas repetidas */
+/* grid-template-columns: repeat(3, 1fr); */
+
+/* grid-template-rows define as linhas */
+/* grid-template-rows: 200px 300px; */
+
+/* grid-column define a ocupação horizontal */
+/* grid-column: span 2; */
+
+/* grid-row define a ocupação vertical */
+/* grid-row: span 2; */
+
+/* grid-template-areas organiza elementos por áreas nomeadas */
+/* grid-template-areas: "header header" "main sidebar"; */
+
+/* place-items alinha os itens nos dois eixos */
+/* place-items: center; */
+
+/* Exemplo de Grid */
+/*
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+*/
+
+
+/* ==========================================================
+   4. TEXTOS E TIPOGRAFIA
+   ========================================================== */
+
+/* font-family define a família da fonte */
+/* font-family: 'Montserrat', sans-serif; */
+
+/* font-size define o tamanho do texto */
+/* font-size: 20px; */
+
+/* font-weight define a espessura da fonte */
+/* font-weight: 400; normal */
+/* font-weight: 700; negrito */
+/* font-weight: 300; fonte mais fina */
+
+/* font-style define o estilo da fonte */
+/* font-style: italic; */
+
+/* color define a cor do texto */
+/* color: #080866; */
+
+/* text-align define o alinhamento */
+/* text-align: left; */
+/* text-align: center; */
+/* text-align: right; */
+/* text-align: justify; */
+
+/* text-decoration adiciona ou remove decoração */
+/* text-decoration: none; */
+/* text-decoration: underline; */
+
+/* text-transform transforma as letras */
+/* text-transform: uppercase; letras maiúsculas */
+/* text-transform: lowercase; letras minúsculas */
+/* text-transform: capitalize; iniciais maiúsculas */
+
+/* letter-spacing define o espaço entre letras */
+/* letter-spacing: 2px; */
+
+/* word-spacing define o espaço entre palavras */
+/* word-spacing: 5px; */
+
+/* line-height define o espaço entre linhas */
+/* line-height: 1.6; */
+
+/* text-indent define o recuo da primeira linha */
+/* text-indent: 30px; */
+
+/* text-shadow adiciona sombra ao texto */
+/* text-shadow: 2px 2px 5px rgba(0,0,0,0.3); */
+
+/* white-space controla as quebras de linha */
+/* white-space: nowrap; */
+
+/* overflow-wrap permite quebrar palavras longas */
+/* overflow-wrap: break-word; */
+
+/* Exemplo de tipografia */
+/*
+.titulo {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 36px;
+    font-weight: 700;
     color: #080866;
+    text-align: left;
+    letter-spacing: 1px;
+    line-height: 1.2;
+}
+*/
+
+
+/* ==========================================================
+   5. CORES E FUNDOS
+   ========================================================== */
+
+/* background define o fundo completo */
+/* background: #080866; */
+
+/* background-color define a cor de fundo */
+/* background-color: #ede8df; */
+
+/* background-image adiciona uma imagem de fundo */
+/* background-image: url('./imgs/fundo.jpg'); */
+
+/* background-size define o tamanho da imagem */
+/* background-size: cover; */
+/* background-size: contain; */
+
+/* background-position define a posição da imagem */
+/* background-position: center; */
+/* background-position: top; */
+/* background-position: bottom; */
+
+/* background-repeat controla a repetição */
+/* background-repeat: no-repeat; */
+
+/* background-attachment controla o comportamento do fundo */
+/* background-attachment: fixed; */
+
+/* opacity controla a transparência do elemento */
+/* opacity: 0.5; */
+
+/* linear-gradient cria um degradê linear */
+/* background: linear-gradient(90deg, #080866, #188cff); */
+
+/* radial-gradient cria um degradê circular */
+/* background: radial-gradient(circle, #188cff, #080866); */
+
+/* Exemplo de fundo */
+/*
+.secao {
+    background-color: #080866;
+    background-image: url('./imgs/fundo.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+*/
+
+
+/* ==========================================================
+   6. BORDAS, CANTOS E SOMBRAS
+   ========================================================== */
+
+/* border define uma borda completa */
+/* border: 1px solid #080866; */
+
+/* border-width define a espessura */
+/* border-width: 2px; */
+
+/* border-style define o estilo */
+/* border-style: solid; */
+/* border-style: dashed; */
+/* border-style: dotted; */
+/* border-style: none; */
+
+/* border-color define a cor da borda */
+/* border-color: #188cff; */
+
+/* border-radius arredonda os cantos */
+/* border-radius: 15px; */
+/* border-radius: 50%; */
+
+/* border-top define a borda superior */
+/* border-top: 1px solid black; */
+
+/* border-bottom define a borda inferior */
+/* border-bottom: 1px solid black; */
+
+/* border-left define a borda esquerda */
+/* border-left: 1px solid black; */
+
+/* border-right define a borda direita */
+/* border-right: 1px solid black; */
+
+/* box-shadow adiciona sombra ao elemento */
+/* box-shadow: 0 5px 15px rgba(0,0,0,0.2); */
+
+/* outline adiciona um contorno externo */
+/* outline: 2px solid #188cff; */
+
+/* Exemplo de card */
+/*
+.card {
+    border: 1px solid #080866;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+*/
+
+
+/* ==========================================================
+   7. IMAGENS E ELEMENTOS VISUAIS
+   ========================================================== */
+
+/* object-fit define como a imagem ocupa o espaço */
+/* object-fit: cover; preenche o espaço, podendo cortar */
+/* object-fit: contain; mostra a imagem inteira */
+
+/* object-position define qual parte da imagem aparece */
+/* object-position: center; */
+/* object-position: top; */
+/* object-position: bottom; */
+
+/* aspect-ratio define a proporção da imagem */
+/* aspect-ratio: 16 / 9; */
+/* aspect-ratio: 1 / 1; */
+
+/* filter aplica efeitos visuais */
+/* filter: blur(5px); desfoca */
+/* filter: grayscale(100%); deixa em preto e branco */
+/* filter: brightness(120%); aumenta o brilho */
+/* filter: contrast(150%); aumenta o contraste */
+
+/* clip-path recorta o elemento em uma forma */
+/* clip-path: circle(50%); */
+
+/* Exemplo de imagem */
+/*
+.imagem img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+}
+*/
+
+
+/* ==========================================================
+   8. POSICIONAMENTO
+   ========================================================== */
+
+/* position define o posicionamento do elemento */
+/* position: static; posicionamento padrão */
+/* position: relative; relativo à posição original */
+/* position: absolute; relativo ao ancestral posicionado */
+/* position: fixed; fixo na tela */
+/* position: sticky; acompanha a rolagem */
+
+/* top define a distância do topo */
+/* top: 20px; */
+
+/* bottom define a distância inferior */
+/* bottom: 20px; */
+
+/* left define a distância da esquerda */
+/* left: 20px; */
+
+/* right define a distância da direita */
+/* right: 20px; */
+
+/* z-index controla a sobreposição dos elementos */
+/* z-index: 10; */
+
+/* inset define simultaneamente as quatro distâncias */
+/* inset: 0; */
+
+/* Exemplo de menu fixo */
+/*
+.menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+*/
+
+
+/* ==========================================================
+   9. INTERAÇÕES E ANIMAÇÕES
+   ========================================================== */
+
+/* :hover aplica efeitos quando o mouse passa sobre o elemento */
+
+/* :active aplica efeitos enquanto o elemento é pressionado */
+
+/* :focus aplica efeitos quando o elemento recebe foco */
+
+/* :focus-within aplica efeitos quando um elemento interno recebe foco */
+
+/* transition cria uma transição suave */
+/* transition: all 0.3s ease; */
+
+/* transform modifica posição, tamanho e rotação */
+/* transform: scale(1.1); aumenta o elemento */
+/* transform: rotate(45deg); rotaciona */
+/* transform: translateX(20px); desloca horizontalmente */
+/* transform: translateY(-10px); desloca verticalmente */
+/* transform: skew(10deg); inclina */
+
+/* animation aplica uma animação */
+/* animation: aparecer 2s ease; */
+
+/* @keyframes define as etapas da animação */
+
+/* animation-duration define a duração */
+/* animation-duration: 2s; */
+
+/* animation-delay define o atraso */
+/* animation-delay: 1s; */
+
+/* animation-iteration-count define as repetições */
+/* animation-iteration-count: infinite; */
+
+/* Exemplo de efeito hover */
+/*
+.botao {
+    transition: all 0.3s ease;
 }
 
-.rodape-coluna a {
-    font-size: 14px;
-    color: #000;
-    text-decoration: none;
-    overflow-wrap: anywhere;
+.botao:hover {
+    transform: translateY(-5px);
+    background-color: #188cff;
+}
+*/
+
+/* Exemplo de animação */
+/*
+@keyframes aparecer {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
 }
 
-.rodape-coluna a:hover {
-    color: #188cff;
+.elemento {
+    animation: aparecer 1s ease;
 }
+*/
 
+
+/* ==========================================================
+   10. RESPONSIVIDADE
+   ========================================================== */
+
+/* @media cria regras específicas para determinados tamanhos de tela */
+
+/* max-width define a largura máxima de uma condição */
+/* min-width define a largura mínima de uma condição */
+
+/* Unidades responsivas:
+   % = porcentagem do elemento de referência
+   vw = porcentagem da largura da tela
+   vh = porcentagem da altura da tela
+   rem = relativo à fonte raiz
+   em = relativo ao tamanho da fonte do contexto
+   fr = fração do espaço disponível no Grid
+*/
+
+/* clamp define valor mínimo, preferencial e máximo */
+/* font-size: clamp(20px, 4vw, 40px); */
+
+/* min escolhe o menor valor */
+/* width: min(100%, 1200px); */
+
+/* max escolhe o maior valor */
+/* width: max(50%, 300px); */
+
+/* Exemplo de responsividade para tablets e celulares */
+/*
 @media (max-width: 768px) {
-    .rodape {
-        padding: 55px 6%;
+    .container {
+        flex-direction: column;
     }
 
-    .rodape-container {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 40px 25px;
+    .titulo {
+        font-size: 25px;
     }
 
-    .rodape-marca img {
-        width: 140px;
+    .imagem {
+        width: 100%;
     }
 }
+*/
 
+/* Exemplo de responsividade para celulares menores */
+/*
 @media (max-width: 480px) {
-    .rodape-container {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 35px 18px;
+    .container {
+        padding: 15px;
     }
 
-    .rodape-marca img {
-        width: 120px;
-    }
-
-    .rodape-coluna h3 {
-        font-size: 15px;
-    }
-
-    .rodape-coluna a {
-        font-size: 12px;
-    }
-
-    .rodape-marca p {
-        font-size: 11px;
+    .titulo {
+        font-size: 22px;
     }
 }
+*/
+
+
+/* ==========================================================
+   11. PSEUDO-ELEMENTOS
+   ========================================================== */
+
+/* ::before adiciona conteúdo antes do elemento */
+/* ::after adiciona conteúdo depois do elemento */
+/* ::first-letter estiliza a primeira letra */
+/* ::first-line estiliza a primeira linha */
+/* ::selection estiliza o texto selecionado */
+/* ::placeholder estiliza o texto de indicação dos campos */
+
+/* Exemplo de linha decorativa abaixo do título */
+/*
+.titulo::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: #188cff;
+    margin-top: 10px;
+}
+*/
+
+
+/* ==========================================================
+   12. FORMULÁRIOS E BOTÕES
+   ========================================================== */
+
+/* cursor define o formato do cursor */
+/* cursor: pointer; mostra uma mãozinha */
+/* cursor: not-allowed; indica que não é permitido */
+
+/* appearance controla a aparência padrão do navegador */
+/* appearance: none; */
+
+/* resize controla o redimensionamento de campos */
+/* resize: none; impede redimensionamento */
+/* resize: vertical; permite redimensionamento vertical */
+
+/* accent-color define a cor de controles */
+/* accent-color: #188cff; */
+
+/* :disabled estiliza elementos desabilitados */
+/* :checked estiliza opções marcadas */
+
+/* Exemplo de formulário */
+/*
+input,
+textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: inherit;
+    outline: none;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #188cff;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+}
+*/
+
+
+/* ==========================================================
+   13. UNIDADES DE MEDIDA
+   ========================================================== */
+
+/* px = pixels, medida fixa */
+/* % = porcentagem relativa ao elemento de referência */
+/* vw = porcentagem da largura da janela */
+/* vh = porcentagem da altura da janela */
+/* rem = relativo ao tamanho da fonte raiz */
+/* em = relativo ao tamanho da fonte do contexto */
+/* fr = fração do espaço disponível no Grid */
+
+/* auto = navegador calcula automaticamente */
+/* inherit = herda o valor do elemento pai */
+/* initial = restaura o valor inicial da propriedade */
+/* unset = aplica o comportamento de herança ou valor inicial */
+
+
+/* ==========================================================
+   14. FUNÇÕES CSS
+   ========================================================== */
+
+/* calc realiza cálculos matemáticos */
+/* width: calc(100% - 40px); */
+
+/* clamp limita um valor entre mínimo e máximo */
+/* font-size: clamp(20px, 4vw, 40px); */
+
+/* min retorna o menor valor */
+/* width: min(100%, 1200px); */
+
+/* max retorna o maior valor */
+/* width: max(50%, 300px); */
+
+/* var recupera o valor de uma variável CSS */
+/* color: var(--azul); */
+
+/* url indica o caminho de um arquivo */
+/* background-image: url('./imgs/fundo.jpg'); */
+
+/* rgba define cor com transparência */
+/* background-color: rgba(0, 0, 0, 0.5); */
+
+/* hsl define cor por matiz, saturação e luminosidade */
+/* color: hsl(240, 100%, 20%); */
+
+
+/* ==========================================================
+   15. VARIÁVEIS CSS
+   ========================================================== */
+
+/* :root permite criar variáveis globais */
+/*
+:root {
+    --azul: #080866;
+    --azul-claro: #188cff;
+    --bege: #ede8df;
+    --texto: #101044;
+}
+
+.titulo {
+    color: var(--azul);
+}
+
+.secao {
+    background-color: var(--bege);
+}
+*/
+
+
+/* ==========================================================
+   FIM DO GUIA DE CSS
+   ========================================================== */
